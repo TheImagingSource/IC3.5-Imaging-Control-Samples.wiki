@@ -1,0 +1,1 @@
+This affects cameras with IMX 236 and IMX 290 sensors. Theses sensors automatically change into Global Reset Shutter mode, if they are triggered. Then the exposure time is equal to the frame rate's time span, e.g. 30fps = 33ms. The lines of the sensor are read out one by one and they are light sensitive all the time. The effect is, the image becomes brighter to the bottom.
